@@ -1,0 +1,73 @@
+{
+  "metadata": {
+    "name": "Find a pixel colour, then click it",
+    "created": 1779014515.2081044,
+    "modified": 1779014515.2081044,
+    "description": "Looks for a colour in a window and clicks where it was found."
+  },
+  "playback": {
+    "speed": 1.0,
+    "repetitions": 1,
+    "mouse_path_mode": "recorded"
+  },
+  "actions": [
+    {
+      "action_type": "find_pixel",
+      "timestamp": 1779014286.1505642,
+      "enabled": true,
+      "label": "",
+      "comment": "",
+      "window_title": "Untitled - Notepad",
+      "capture_mode": "gdi",
+      "crop_x": 195,
+      "crop_y": 300,
+      "crop_w": 66,
+      "crop_h": 47,
+      "target_color": "#727CFF",
+      "tolerance": 0,
+      "target_variable": "PIXEL_FOUND",
+      "out_x_var": "FOUND_X",
+      "out_y_var": "FOUND_Y"
+    },
+    {
+      "action_type": "if_condition",
+      "timestamp": 1779014443.2415698,
+      "enabled": true,
+      "label": "",
+      "comment": "",
+      "condition_type": "variable_matches",
+      "template_b64": "",
+      "threshold": 0.8,
+      "window_title": "",
+      "crop_x": 0,
+      "crop_y": 0,
+      "crop_w": 0,
+      "crop_h": 0,
+      "capture_mode": "gdi",
+      "target_color": "#FFFFFF",
+      "tolerance": 0,
+      "expected_text": "",
+      "variable_name": "PIXEL_FOUND",
+      "match_type": "is true"
+    },
+    {
+      "action_type": "mouse_click",
+      "timestamp": 1779014453.3486493,
+      "enabled": true,
+      "label": "",
+      "comment": "",
+      "x": "{FOUND_X}",
+      "y": "{FOUND_Y}",
+      "button": "left",
+      "click_type": "single",
+      "modifiers": []
+    },
+    {
+      "action_type": "end_if",
+      "timestamp": 1779014450.2936995,
+      "enabled": true,
+      "label": "",
+      "comment": ""
+    }
+  ]
+}
